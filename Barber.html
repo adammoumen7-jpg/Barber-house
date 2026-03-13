@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber House – Barber et salon de coiffure à Sevran (93270)</title>
+    <meta name="description" content="Découvrez Barber House à Sevran (93270). Votre barber professionnel pour coupes hommes, tailles de barbe et dégradés précis dans une ambiance moderne et haut de gamme.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#c5a059',
+                        secondary: '#1a1a1a',
+                        background: '#0a0a0a',
+                        card: '#141414',
+                        muted: '#a0a0a0',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        #main-header {
+            transition: transform 0.4s ease-in-out, background-color 0.3s ease, padding 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-background text-white font-sans overflow-x-hidden">
+
+    <header id="main-header" class="fixed top-0 w-full z-50 py-6">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold italic text-primary">Barber House</a>
+            <nav class="hidden md:flex gap-8 text-xs font-bold tracking-widest uppercase">
+                <a href="#accueil" class="hover:text-primary transition-colors">Accueil</a>
+                <a href="#services" class="hover:text-primary transition-colors">Services</a>
+                <a href="#galerie" class="hover:text-primary transition-colors">Galerie</a>
+                <a href="#avis" class="hover:text-primary transition-colors">Avis</a>
+                <a href="#a-propos" class="hover:text-primary transition-colors">À propos</a>
+                <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+            </nav>
+            <a href="tel:+33123456789" class="bg-primary text-black px-6 py-2 rounded-sm font-bold text-xs hover:bg-white transition-all">
+                APPELER
+            </a>
+        </div>
+    </header>
+
+    <section id="accueil" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="Photos/Hero.jpeg" alt="Atmosphère luxueuse chez Barber House Sevran" class="w-full h-full object-cover brightness-[0.3]">
+        </div>
+        <div class="relative z-10 container mx-auto px-6 text-center animate-fade-in">
+            <h1 class="text-5xl md:text-8xl font-serif font-bold mb-6 tracking-tight">
+                Barber House <br>
+                <span class="text-primary italic">Sevran</span>
+            </h1>
+            <p class="text-lg md:text-xl text-muted max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Ambiance haut de gamme, accueil chaleureux et coupes précises. L'expérience barber shop premium au cœur de Sevran.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+33123456789" class="bg-primary text-black px-10 py-4 font-bold tracking-widest uppercase hover:bg-white transition-all">
+                    Appeler le salon
+                </a>
+                <a href="https://www.google.com/maps?q=Barber+House+49+Bd+Westinghouse+93270+Sevran" target="_blank" class="border border-white/20 bg-black/50 backdrop-blur-sm px-10 py-4 font-bold tracking-widest uppercase hover:bg-white/10 transition-all">
+                    Voir sur Google Maps
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-30">
+            <i data-lucide="chevron-down" size="32"></i>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-background reveal">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4">Nos Services</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="p-8 bg-card border border-white/5 hover:border-primary/30 transition-all group">
+                    <div class="mb-6 text-primary group-hover:scale-110 transition-transform">
+                        <i data-lucide="scissors" size="40"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Coupe Homme</h3>
+                    <p class="text-muted text-sm mb-6">Coupe classique ou moderne, dégradé à blanc, finitions précises.</p>
+                    <div class="text-2xl font-serif text-primary">20€</div>
+                </div>
+                <div class="p-8 bg-card border border-white/5 hover:border-primary/30 transition-all group">
+                    <div class="mb-6 text-primary group-hover:scale-110 transition-transform">
+                        <i data-lucide="brush" size="40"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Taille de Barbe</h3>
+                    <p class="text-muted text-sm mb-6">Entretien, traçage des contours au rasoir et soin hydratant.</p>
+                    <div class="text-2xl font-serif text-primary">15€</div>
+                </div>
+                <div class="p-8 bg-card border border-white/5 hover:border-primary/30 transition-all group">
+                    <div class="mb-6 text-primary group-hover:scale-110 transition-transform">
+                        <i data-lucide="user" size="40"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Forfait Combo</h3>
+                    <p class="text-muted text-sm mb-6">Le combo complet pour un look impeccable de la tête aux pieds.</p>
+                    <div class="text-2xl font-serif text-primary">30€</div>
+                </div>
+                <div class="p-8 bg-card border border-white/5 hover:border-primary/30 transition-all group">
+                    <div class="mb-6 text-primary group-hover:scale-110 transition-transform">
+                        <i data-lucide="scissors" size="40"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 uppercase tracking-wider">Coupe Enfant</h3>
+                    <p class="text-muted text-sm mb-6">Coupe adaptée aux plus jeunes dans une ambiance détendue.</p>
+                    <div class="text-2xl font-serif text-primary">15€</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galerie" class="py-24 bg-secondary reveal">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4">Le Salon</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="relative h-80 overflow-hidden group">
+                    <img src="Photos/Salon.jpeg" alt="Vue d'ensemble du salon Barber House" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110">
+                </div>
+                <div class="relative h-80 overflow-hidden group">
+                    <img src="Photos/Intérieur.jpeg" alt="Détails de l'intérieur industriel chic" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110">
+                </div>
+                <div class="relative h-80 overflow-hidden group">
+                    <img src="Photos/Soins.jpeg" alt="Soins et services professionnels" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110">
+                </div>
+                <div class="relative h-80 overflow-hidden group">
+                    <img src="Photos/Façade.png" alt="Façade du salon Barber House à Sevran" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="avis" class="py-24 bg-background reveal">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="flex justify-center gap-1 text-primary mb-4">
+                    <i data-lucide="star" fill="currentColor"></i>
+                    <i data-lucide="star" fill="currentColor"></i>
+                    <i data-lucide="star" fill="currentColor"></i>
+                    <i data-lucide="star" fill="currentColor"></i>
+                    <i data-lucide="star" fill="currentColor"></i>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4">L'avis de nos clients</h2>
+                <p class="text-primary font-bold">4,5/5 – 75 avis sur Google</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 bg-card border-l-4 border-primary">
+                    <p class="italic text-muted mb-6">"Accueil chaleureux et service impeccable. L'équipe est passionnée et à l'écoute. Je suis ravi de ma coupe !"</p>
+                    <p class="font-bold tracking-widest uppercase text-xs">Thomas L.</p>
+                </div>
+                <div class="p-8 bg-card border-l-4 border-primary">
+                    <p class="italic text-muted mb-6">"Coupe très propre et rapide, exactement ce que je voulais. Le coiffeur est super pro et le salon est agréable."</p>
+                    <p class="font-bold tracking-widest uppercase text-xs">Sofiane B.</p>
+                </div>
+                <div class="p-8 bg-card border-l-4 border-primary">
+                    <p class="italic text-muted mb-6">"Excellente ambiance, on s'y sent bien accueilli et le résultat est toujours à la hauteur de mes attentes."</p>
+                    <p class="font-bold tracking-widest uppercase text-xs">Nicolas D.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="a-propos" class="py-24 bg-secondary reveal">
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-8">Barber House <span class="text-primary italic">Sevran</span></h2>
+                <div class="space-y-6 text-muted leading-relaxed">
+                    <p>Barber shop de quartier à Sevran, facilement accessible, Barber House est le rendez-vous incontournable pour les hommes qui soignent leur style.</p>
+                    <p>Notre équipe passionnée est spécialisée dans les coupes modernes, les dégradés à blanc, les tailles de barbe millimétrées et les contours précis.</p>
+                    <p>Dans un cadre industriel élégant avec nos fauteuils en cuir confortables, profitez d'un véritable moment de détente.</p>
+                </div>
+                <div class="mt-10 flex gap-6">
+                    <a href="#" class="p-3 border border-white/10 hover:text-primary hover:border-primary transition-all"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="p-3 border border-white/10 hover:text-primary hover:border-primary transition-all"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+            <div class="relative h-[400px] border border-primary/20 p-4">
+                <img src="Photos/Salon.jpeg" alt="L'ambiance luxueuse de Barber House" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-background reveal">
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-16">
+            <div>
+                <h2 class="text-4xl font-serif font-bold mb-8">Infos Pratiques</h2>
+                <div class="space-y-8">
+                    <div class="flex gap-4">
+                        <div class="p-3 bg-primary text-black h-fit"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-widest text-xs mb-1">Adresse</h4>
+                            <p class="text-muted">49 Bd Westinghouse, 93270 Sevran</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="p-3 bg-primary text-black h-fit"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-widest text-xs mb-1">Téléphone</h4>
+                            <p class="text-muted">+33 1 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="p-3 bg-primary text-black h-fit"><i data-lucide="clock"></i></div>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-widest text-xs mb-1">Horaires</h4>
+                            <p class="text-muted text-sm">Mar - Sam : 10h00 - 20h00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-2 bg-card p-10 border border-white/5">
+                <h3 class="text-2xl font-serif font-bold mb-8">Contactez-nous</h3>
+                <form class="space-y-6" onsubmit="event.preventDefault()">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Nom" class="w-full bg-secondary border border-white/10 p-4 focus:border-primary outline-none">
+                        <input type="email" placeholder="Email" class="w-full bg-secondary border border-white/10 p-4 focus:border-primary outline-none">
+                    </div>
+                    <textarea placeholder="Message" class="w-full bg-secondary border border-white/10 p-4 h-32 focus:border-primary outline-none"></textarea>
+                    <button class="bg-primary text-black px-12 py-4 font-bold tracking-widest uppercase hover:bg-white transition-all">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-black border-t border-white/5">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <p class="text-primary font-serif italic text-xl mb-1">Barber House</p>
+                <p class="text-muted text-[10px] uppercase tracking-widest">© 2026 Barber House – Tous droits réservés</p>
+            </div>
+            <a href="#" class="flex items-center gap-2 text-primary text-xs uppercase tracking-widest font-bold hover:text-white transition-colors">
+                Retour en haut <i data-lucide="chevron-up" size="16"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Header scroll effect: Hide on scroll down, show on scroll up
+        let lastScrollY = window.scrollY;
+        const header = document.getElementById('main-header');
+
+        window.addEventListener('scroll', () => {
+            const currentScrollY = window.scrollY;
+
+            // Hide/Show logic
+            if (currentScrollY > lastScrollY && currentScrollY > 100) {
+                // Scrolling down
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                // Scrolling up
+                header.style.transform = 'translateY(0)';
+            }
+
+            // Visual style logic (glass effect, no golden border)
+            if (currentScrollY > 50) {
+                header.classList.add('bg-black/95', 'backdrop-blur-md');
+                header.classList.remove('py-6');
+                header.classList.add('py-4');
+            } else {
+                header.classList.remove('bg-black/95', 'backdrop-blur-md', 'py-4');
+                header.classList.add('py-6');
+            }
+
+            lastScrollY = currentScrollY;
+        });
+
+        // Reveal on scroll
+        const reveals = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            reveals.forEach(reveal => {
+                const windowHeight = window.innerHeight;
+                const revealTop = reveal.getBoundingClientRect().top;
+                const revealPoint = 150;
+                if (revealTop < windowHeight - revealPoint) {
+                    reveal.classList.add('active');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll(); // Initial check
+    </script>
+</body>
+</html>
